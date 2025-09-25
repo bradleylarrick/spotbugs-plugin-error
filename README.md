@@ -62,11 +62,10 @@ The listing for `target/deploy` is:
 ```
 And the Spotbugs report shows up in the Project Reports section of the site.
 
-2. Update the version of the plugin to `4.9.5.0`.
-3. Run a build again:
+2. Run a build again with the new plugin version:
 
 ```
-mvn clean verify site-deploy
+mvn -Dspotbugs.plugin.version=4.9.5.0 clean verify site-deploy
 ```
 
 The listing for `target/deploy` is now:
