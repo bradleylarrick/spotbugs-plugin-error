@@ -246,4 +246,8 @@ public class Base16 {
 
     return digit;
   }
+  
+  public boolean equals(Object that) {
+	  return super.equals(that);
+  }
 }
